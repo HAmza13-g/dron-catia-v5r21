@@ -1,45 +1,52 @@
-﻿# Drone CATIA V5R21
+# Drone CATIA V5R21
 
-Projet de conception mecanique d'un drone quadricopter realise avec **CATIA V5R21**.
+Projet de conception mécanique d'un drone quadricoptère réalisé avec **CATIA V5R21**.
 
-Ce depot rassemble le modele assemble, les pieces individuelles et les formats d'echange STEP et IGES du projet **Drone CATIA V5R21**.
+Ce dépôt rassemble l'assemblage complet, toutes les pièces individuelles et les formats d'échange STEP/IGES du projet.
 
-![Assemblage - vue du dessus](docs/images/catia-v5r21-assembly-top.png)
+![Assemblage du drone - vue du dessus](docs/images/catia-v5r21-assembly-top.png)
 
-![Assemblage - vue dessous](docs/images/catia-v5r21-assembly-bottom.png)
+![Assemblage du drone - vue du dessous](docs/images/catia-v5r21-assembly-bottom.png)
 
-## Description
+## Structure du dépôt
 
-Le drone est compose d'une structure centrale quadrangulaire, de quatre bras, de quatre moteurs, de quatre helices et d'un ensemble de plaques, caches et pieces de fixation. Chaque partie est disponible comme fichier CATIA individuel afin de faciliter l'edition, l'assemblage et l'impression technique.
+```text
+drone-catia-v5r21/
+├── catia/
+│   └── Drone Assembly.CATProduct
+├── parts/
+│   └── pièces individuelles *.CATPart
+├── exports/
+│   ├── Drone Assembly.stp
+│   └── Drone Assembly.igs
+└── docs/
+    └── images/
+```
 
-## Contenu du projet
+## Contenu
 
-- `Drone Assembly.CATProduct` : assemblage principal CATIA
-- `Drone Assembly.stp` : modele echangeable STEP
-- `Drone Assembly.igs` : modele echangeable IGES
-- `*.CATPart` : pieces et composants individuels
-- `docs/images/` : vues d'assemblage du drone
+- [`catia/`](catia/) : assemblage principal CATIA V5R21
+- [`parts/`](parts/) : pièces CATIA individuelles
+- [`exports/`](exports/) : modèles STEP et IGES importables dans d'autres logiciels CAO
+- [`docs/images/`](docs/images/) : vues d'assemblage du drone
 
-## Logiciel recommande
+## Ouvrir le projet
 
-- **CATIA V5 R21** ou une version compatible
-- Visualiseur STEP/IGES pour consulter les versions neutres sans CATIA
+1. Installer **CATIA V5R21** ou une version compatible.
+2. Conserver tous les dossiers et leur structure.
+3. Ouvrir [`catia/Drone Assembly.CATProduct`](catia/Drone%20Assembly.CATProduct).
+4. En cas de pièces manquantes, sélectionner le dossier `parts/` lors de la résolution des liens.
 
-## Piéces principales
+Pour utiliser le modèle sans CATIA, importer [`exports/Drone Assembly.stp`](exports/Drone%20Assembly.stp) ou [`exports/Drone Assembly.igs`](exports/Drone%20Assembly.igs) dans un logiciel compatible STEP/IGES.
 
-- Structure centrale : `Main Frame.CATPart`
-- Bras : `Arm.CATPart`, `Modified Arm.CATPart`, `Symmetry of Modified Arm.CATPart`
-- Moteurs : `Motor.CATPart`
-- Helicopteres : `Propeller.CATPart`
-- Unite de controle : `Controller Unit.CATPart`
-- Plaque de couverture : `Cover Plate.CATPart`
-- Supports, ecrous et boulons : fichiers `Nut-*.CATPart`, `Bolt-*.CATPart`
+## Pièces principales
 
-## Utilisation
-
-1. Ouvrez `Drone Assembly.CATProduct` avec CATIA V5 R21.
-2. Verifiez que tous les fichiers `CATPart` sont dans le meme dossier.
-3. Chargez les liens de l'assemblage si CATIA demande leur resolution.
-4. Pour un logiciel tiers, importez `Drone Assembly.stp` ou `Drone Assembly.igs`.
-
-
+| Élément | Fichier |
+|---|---|
+| Structure principale | [`Main Frame.CATPart`](parts/Main%20Frame.CATPart) |
+| Bras | [`Arm.CATPart`](parts/Arm.CATPart) |
+| Bras modifiés | [`Modified Arm.CATPart`](parts/Modified%20Arm.CATPart) |
+| Moteurs | [`Motor.CATPart`](parts/Motor.CATPart) |
+| Hélices | [`Propeller.CATPart`](parts/Propeller.CATPart) |
+| Unité de contrôle | [`Controller Unit.CATPart`](parts/Controller%20Unit.CATPart) |
+| Plaque de couverture | [`Cover Plate.CATPart`](parts/Cover%20Plate.CATPart) |
