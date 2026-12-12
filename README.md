@@ -25,7 +25,7 @@ Le drone est compose d'une structure centrale quadrangulaire, de quatre bras, de
 - **CATIA V5 R21** ou une version compatible
 - Visualiseur STEP/IGES pour consulter les versions neutres sans CATIA
 
-## PiÃ¨ces principales
+## Piéces principales
 
 - Structure centrale : `Main Frame.CATPart`
 - Bras : `Arm.CATPart`, `Modified Arm.CATPart`, `Symmetry of Modified Arm.CATPart`
