@@ -1,12 +1,12 @@
-# Drone VATIA V5R21
+﻿# Drone CATIA V5R21
 
-Projet de conception mecanique d'un drone quadricopter realise avec **CATIA V5 R21**.
+Projet de conception mecanique d'un drone quadricopter realise avec **CATIA V5R21**.
 
-Ce depot rassemble le modele assemble, les pieces individuelles et les formats d'echange STEP et IGES du projet **Drone VATIA V5R21**.
+Ce depot rassemble le modele assemble, les pieces individuelles et les formats d'echange STEP et IGES du projet **Drone CATIA V5R21**.
 
-![Assemblage - vue du dessus](docs/images/vatia-v5r21-assembly-top.png)
+![Assemblage - vue du dessus](docs/images/catia-v5r21-assembly-top.png)
 
-![Assemblage - vue dessous](docs/images/vatia-v5r21-assembly-bottom.png)
+![Assemblage - vue dessous](docs/images/catia-v5r21-assembly-bottom.png)
 
 ## Description
 
@@ -25,7 +25,7 @@ Le drone est compose d'une structure centrale quadrangulaire, de quatre bras, de
 - **CATIA V5 R21** ou une version compatible
 - Visualiseur STEP/IGES pour consulter les versions neutres sans CATIA
 
-## Pièces principales
+## PiÃ¨ces principales
 
 - Structure centrale : `Main Frame.CATPart`
 - Bras : `Arm.CATPart`, `Modified Arm.CATPart`, `Symmetry of Modified Arm.CATPart`
@@ -42,6 +42,4 @@ Le drone est compose d'une structure centrale quadrangulaire, de quatre bras, de
 3. Chargez les liens de l'assemblage si CATIA demande leur resolution.
 4. Pour un logiciel tiers, importez `Drone Assembly.stp` ou `Drone Assembly.igs`.
 
-## Auteur
 
-Projet **VATIA V5R21** realise par **VATIA**.
