@@ -1,8 +1,8 @@
 # Drone CATIA V5R21
 
-Projet de conception mécanique d'un drone quadricoptère réalisé avec **CATIA V5R21**.
+Projet de conception mécanique d'un drone quadricoptère réalisé avec **CATIA V5 R2021** (version CATIA V5R21).
 
-Ce dépôt rassemble l'assemblage complet, toutes les pièces individuelles et les formats d'échange STEP/IGES du projet.
+Ce dépôt rassemble l'assemblage complet et toutes les pièces individuelles du projet au format CATIA.
 
 ![Assemblage du drone - vue du dessus](docs/images/catia-v5r21-assembly-top.png)
 
@@ -16,9 +16,6 @@ drone-catia-v5r21/
 │   └── Drone Assembly.CATProduct
 ├── parts/
 │   └── pièces individuelles *.CATPart
-├── exports/
-│   ├── Drone Assembly.stp
-│   └── Drone Assembly.igs
 └── docs/
     └── images/
 ```
@@ -27,17 +24,14 @@ drone-catia-v5r21/
 
 - [`catia/`](catia/) : assemblage principal CATIA V5R21
 - [`parts/`](parts/) : pièces CATIA individuelles
-- [`exports/`](exports/) : modèles STEP et IGES importables dans d'autres logiciels CAO
 - [`docs/images/`](docs/images/) : vues d'assemblage du drone
 
 ## Ouvrir le projet
 
-1. Installer **CATIA V5R21** ou une version compatible.
+1. Installer **CATIA V5 R2021** (version CATIA V5R21) ou une version compatible.
 2. Conserver tous les dossiers et leur structure.
 3. Ouvrir [`catia/Drone Assembly.CATProduct`](catia/Drone%20Assembly.CATProduct).
 4. En cas de pièces manquantes, sélectionner le dossier `parts/` lors de la résolution des liens.
-
-Pour utiliser le modèle sans CATIA, importer [`exports/Drone Assembly.stp`](exports/Drone%20Assembly.stp) ou [`exports/Drone Assembly.igs`](exports/Drone%20Assembly.igs) dans un logiciel compatible STEP/IGES.
 
 ## Pièces principales
 
